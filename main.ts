@@ -8,7 +8,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_LINE =
-  "Tell my 47 open tabs I loved them all, especially the one titled 'how to stop procrastinating'.";
+  "At 1%, my last words: tell my 47 open tabs I loved them all, especially the one titled 'how to stop procrastinating'.";
 
 const MAX_CHARS = 200;
 
